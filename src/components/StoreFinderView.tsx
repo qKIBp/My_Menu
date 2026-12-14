@@ -1133,16 +1133,18 @@ function StoreFinderContent({
                       상세 정보 보기
                     </button>
                   </div>
-                  {infoWindowStore.photoUri && infoWindowStore.photoAttribution && (
-                    <a
-                      href={infoWindowStore.photoAttribution.uri}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[10px] text-light-outline hover:underline truncate"
-                    >
-                      사진: {infoWindowStore.photoAttribution.displayName}
-                    </a>
-                  )}
+                  {infoWindowStore.photoUri &&
+                    infoWindowStore.photoAttribution &&
+                    /^https?:\/\//i.test(infoWindowStore.photoAttribution.uri) && (
+                      <a
+                        href={infoWindowStore.photoAttribution.uri}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[10px] text-light-outline hover:underline truncate"
+                      >
+                        사진: {infoWindowStore.photoAttribution.displayName}
+                      </a>
+                    )}
                 </div>
               </InfoWindow>
             )}

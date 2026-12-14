@@ -3,7 +3,22 @@ import {registerSW} from 'virtual:pwa-register';
 import App from './App.tsx';
 import './index.css';
 
-registerSW({immediate: true});
+const isEmbedded = (() => {
+  try {
+    return window.self !== window.top;
+  } catch {
+    return true;
+  }
+})();
+
+if (!isEmbedded && 'serviceWorker' in navigator) {
+  registerSW({
+    immediate: true,
+    onRegisterError() {
+      // Ignore service worker registration errors in restricted browser contexts
+    },
+  });
+}
 
 (window as unknown as { gm_authFailure?: () => void }).gm_authFailure = () => {
   window.dispatchEvent(new CustomEvent('gmp-quota-exceeded'));
