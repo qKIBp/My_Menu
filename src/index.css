@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #FED7AA;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+
+  --color-light-primary: #FFAE3C;
+  --color-light-on-primary: #1C110B;
+  --color-light-primary-container: #FFF0E0;
+  --color-light-on-primary-container: #552100;
+  --color-light-secondary: #8F4D27;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFEDE6;
+  --color-light-on-secondary-container: #552100;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFFBF7;
+  --color-light-on-background: #1E1B18;
+  --color-light-surface: #FFFBF7;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF4EB;
+  --color-light-surface-container: #FFE8D6;
+  --color-light-surface-container-high: #FDDCCC;
+  --color-light-on-surface: #1E1B18;
+  --color-light-on-surface-variant: #584237;
+  --color-light-outline: #8C7164;
+  --color-light-outline-variant: #E6D2C5;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Noto Sans KR", sans-serif;
+  --font-title: "Noto Sans KR", sans-serif;
+  --font-body: "Noto Sans KR", sans-serif;
+  --font-label: "Noto Sans KR", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 200ms;
+  --transition-duration-surface-exit: 150ms;
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --transition-timing-function-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer base {
+  html,
+  body,
+  * {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+
+  dialog {
+    margin: auto;
+    padding: 0;
+    max-width: none;
+    max-height: none;
+  }
+
+  dialog::backdrop {
+    background: rgba(15, 23, 42, 0.45);
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes splash-load {
+  0% {
+    transform: scaleX(0);
+  }
+  45% {
+    transform: scaleX(0.55);
+  }
+  80% {
+    transform: scaleX(0.85);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.animate-splash-load {
+  transform-origin: left center;
+  animation: splash-load 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.text-display-lg {
+  font-size: 36px;
+  line-height: 42px;
+  letter-spacing: -0.5px;
+  font-weight: 800;
+}
+
+.text-display-lg-mobile {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.3px;
+  font-weight: 800;
+}
+
+.text-headline-lg {
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: -0.3px;
+  font-weight: 700;
+}
+
+.text-headline-lg-mobile {
+  font-size: 22px;
+  line-height: 30px;
+  letter-spacing: -0.2px;
+  font-weight: 700;
+}
+
+.text-title-lg {
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+  font-weight: 700;
+}
+
+.text-title-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+.text-body-lg {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-label-lg {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+.text-label-md {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.1px;
+  font-weight: 600;
+}
+
+.text-label-sm {
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.2px;
+  font-weight: 500;
+}
+
+.text-mono-sm {
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  font-weight: 500;
+}

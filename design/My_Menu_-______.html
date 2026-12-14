@@ -1,0 +1,620 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Menu — 개인 설정</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95b7b0788074c30d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FED7AA',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#FFAE3C',
+        'light-on-primary': '#1C110B',
+        'light-primary-container': '#FFF0E0',
+        'light-on-primary-container': '#552100',
+        'light-secondary': '#8F4D27',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE6',
+        'light-on-secondary-container': '#552100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFBF7',
+        'light-on-background': '#1E1B18',
+        'light-surface': '#FFFBF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF4EB',
+        'light-surface-container': '#FFE8D6',
+        'light-surface-container-high': '#FDDCCC',
+        'light-on-surface': '#1E1B18',
+        'light-on-surface-variant': '#584237',
+        'light-outline': '#8C7164',
+        'light-outline-variant': '#E6D2C5',
+        'dark-primary': '#FFB690',
+        'dark-on-primary': '#552100',
+        'dark-primary-container': '#F97316',
+        'dark-on-primary-container': '#1C110B',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#743814',
+        'dark-on-secondary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1C110B',
+        'dark-on-background': '#F6DED3',
+        'dark-surface': '#1C110B',
+        'dark-surface-container-lowest': '#160C06',
+        'dark-surface-container-low': '#251913',
+        'dark-surface-container': '#352720',
+        'dark-surface-container-high': '#45362F',
+        'dark-on-surface': '#F6DED3',
+        'dark-on-surface-variant': '#E0C0B1',
+        'dark-outline': '#A78B7D',
+        'dark-outline-variant': '#584237',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.45); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-lg mx-auto bg-light-surface md:my-gutter-xl md:rounded-xl md:border md:border-light-outline-variant/60 md:shadow-sm relative pb-28">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant/60 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md md:rounded-t-xl">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+        <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary inline-flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
+        </span>
+        <span data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface tracking-tight">My Menu</span>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Header -->
+      <div>
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">개인 설정</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">기본 메뉴 주제와 AI 프롬프트, 좋아요 목록을 관리해요.</p>
+      </div>
+
+      <!-- Section 1 & 2 Unified: Pre-selected Menu Topics + Custom Prompt -->
+      <section aria-labelledby="pref-topics-heading" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 id="pref-topics-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">기본 선호 주제</h2>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">홈 화면에 자동 반영</span>
+          </div>
+          <div id="pref-chips" class="flex flex-wrap gap-gutter-sm">
+            <!-- Rendered by script -->
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant/40">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 id="pref-price-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">희망 가격대</h2>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">직접 입력</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <div class="flex-1 relative flex items-center">
+              <input id="min-price-input" type="number" inputmode="numeric" min="0" step="1000" value="5000" placeholder="최소" aria-label="최소 가격 (원)" class="w-full min-h-[44px] pl-gutter-md pr-8 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none transition duration-state-change">
+              <span class="absolute right-3 font-label text-label-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">원</span>
+            </div>
+            <span class="font-title text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">~</span>
+            <div class="flex-1 relative flex items-center">
+              <input id="max-price-input" type="number" inputmode="numeric" min="0" step="1000" value="12000" placeholder="최대" aria-label="최대 가격 (원)" class="w-full min-h-[44px] pl-gutter-md pr-8 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none transition duration-state-change">
+              <span class="absolute right-3 font-label text-label-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">원</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant/40">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">auto_awesome</span>
+              <h2 id="pref-prompt-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">나만의 프롬프트</h2>
+            </div>
+            <button id="settings-prompt-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-md bg-light-primary-container text-light-on-primary-container hover:opacity-90 transition duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit_note</span>
+              <span id="settings-prompt-btn-label" data-design-text-token="label-md" class="font-label text-label-md">직접 수정</span>
+            </button>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">선택한 주제와 가격이 프롬프트 안에 바로 들어가요</span>
+            <div id="settings-prompt-preview" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md text-body-md text-light-on-surface leading-loose"></div>
+            <textarea id="settings-prompt-input" rows="3" placeholder="예: 한식, 매운것에서 5,000원 ~ 12,000원에 맞춰 먹기 좋은 메뉴 3가지를 추천해줘." class="hidden w-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none transition duration-state-change"></textarea>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span id="prompt-saved-toast" data-design-text-token="label-md" class="font-label text-label-md text-success opacity-0 transition duration-state-change">저장되었어요</span>
+            <button id="save-settings-prompt-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center min-h-[40px] px-gutter-lg rounded-md bg-light-primary text-light-on-primary hover:opacity-95 transition duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">프롬프트 저장</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Liked Menus List with Filters, Empty State, Delete Modal -->
+      <section aria-labelledby="liked-list-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="liked-list-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">좋아요 목록</h2>
+          <button id="add-liked-btn" type="button" class="inline-flex items-center gap-gutter-xs min-h-10 px-gutter-md rounded-md bg-light-primary text-light-on-primary hover:opacity-95 transition duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">좋아요 메뉴 추가</span>
+          </button>
+        </div>
+
+        <!-- Liked Items Container OR Empty State -->
+        <div id="liked-items-container" class="flex flex-col gap-gutter-md">
+          <!-- Rendered by script -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="주요 메뉴" class="fixed bottom-0 inset-x-0 z-30 max-w-lg mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/60 px-gutter-md py-gutter-xs grid grid-cols-3 gap-gutter-xs md:rounded-b-xl">
+      <a href="../home/Home.html" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low transition duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">홈</span>
+      </a>
+      <a href="../store-finder/StoreFinder.html" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low transition duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">location_on</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">매장찾기</span>
+      </a>
+      <a href="Settings.html" aria-current="page" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-primary-container bg-light-primary-container">
+        <span class="material-symbols-outlined text-[22px] text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">tune</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">개인 설정</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Add / Edit Liked Menu Modal -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="edit-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="edit-modal-title" class="w-[calc(100%-32px)] max-w-md rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-xl p-gutter-xl text-light-on-surface">
+    <form id="edit-modal-form" class="flex flex-col gap-gutter-lg">
+      <header class="flex items-start justify-between gap-gutter-md">
+        <h2 id="edit-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">좋아요 메뉴 추가</h2>
+        <button id="close-edit-modal" type="button" aria-label="닫기" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </header>
+
+      <div class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">메뉴 이름</span>
+          <input id="edit-menu-name" type="text" required placeholder="예: 매운 떡볶이" class="w-full min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">메모 (선택)</span>
+          <input id="edit-menu-note" type="text" placeholder="예: 친구랑 시험 끝나고 가기" class="w-full min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+        </label>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm">
+        <button id="cancel-edit-modal" type="button" class="min-h-[44px] px-gutter-lg rounded-md bg-light-surface-container-low text-light-on-surface font-label text-label-lg">취소</button>
+        <button type="submit" class="min-h-[44px] px-gutter-xl rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">저장하기</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Delete Confirmation Modal -->
+  <!-- COMPONENT: modal-alert -->
+  <dialog id="delete-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" aria-labelledby="delete-modal-title" aria-describedby="delete-modal-desc" class="w-[calc(100%-32px)] max-w-sm rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-xl p-gutter-xl text-light-on-surface">
+    <div class="flex flex-col gap-gutter-lg">
+      <header class="flex items-center gap-gutter-md">
+        <div class="w-10 h-10 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]">delete_outline</span>
+        </div>
+        <h2 id="delete-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">좋아요 메뉴를 삭제할까요?</h2>
+      </header>
+
+      <p id="delete-modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+        선택한 메뉴가 좋아요 목록에서 삭제됩니다. 언제든 홈에서 다시 추천받아 추가할 수 있어요.
+      </p>
+
+      <footer class="flex items-center justify-end gap-gutter-sm">
+        <button id="cancel-delete-btn" type="button" class="min-h-[44px] px-gutter-lg rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">취소</span>
+        </button>
+        <button id="confirm-delete-btn" type="button" class="min-h-[44px] px-gutter-xl rounded-md bg-light-error text-light-on-error hover:opacity-95 transition">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">삭제하기</span>
+        </button>
+      </footer>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      const ALL_TOPICS = ['한식', '일식', '중식', '양식', '분식', '매운것', '달달한것', '짠것', '담백한것', '따뜻한 국물'];
+
+      const DEFAULT_STATE = {
+        selectedTopics: ['한식', '매운것'],
+        minPrice: '5000',
+        maxPrice: '12000',
+        customPrompt: '',
+        likedMenus: [
+          { id: 'kimchi-stew', name: '매콤한 김치찌개', tags: ['한식', '매운것'], status: 'in_progress', note: '학교 앞 김치찌개집 가보기' },
+          { id: 'cheese-katsu', name: '바삭한 치즈 돈카츠', tags: ['일식', '담백한것'], status: 'in_progress', note: '점심 특선으로 추천받음' }
+        ]
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem('mymenu_state');
+          if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+          const parsed = JSON.parse(raw);
+          return {
+            selectedTopics: Array.isArray(parsed.selectedTopics) ? parsed.selectedTopics : DEFAULT_STATE.selectedTopics,
+            minPrice: typeof parsed.minPrice === 'string' ? parsed.minPrice : DEFAULT_STATE.minPrice,
+            maxPrice: typeof parsed.maxPrice === 'string' ? parsed.maxPrice : DEFAULT_STATE.maxPrice,
+            customPrompt: typeof parsed.customPrompt === 'string' ? parsed.customPrompt : '',
+            likedMenus: Array.isArray(parsed.likedMenus) ? parsed.likedMenus : DEFAULT_STATE.likedMenus
+          };
+        } catch (e) {
+          return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        }
+      }
+
+      function saveState(state) {
+        try {
+          localStorage.setItem('mymenu_state', JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      let state = loadState();
+      let activeFilter = 'all';
+      let editingMenuId = null;
+      let deletingMenuId = null;
+
+      function formatPriceText(minVal, maxVal) {
+        const hasMin = minVal !== '' && !Number.isNaN(Number(minVal));
+        const hasMax = maxVal !== '' && !Number.isNaN(Number(maxVal));
+        if (hasMin && hasMax) {
+          return `${Number(minVal).toLocaleString()}원 ~ ${Number(maxVal).toLocaleString()}원`;
+        }
+        if (hasMin) {
+          return `${Number(minVal).toLocaleString()}원 이상`;
+        }
+        if (hasMax) {
+          return `${Number(maxVal).toLocaleString()}원 이하`;
+        }
+        return '원하는 가격';
+      }
+
+      function buildSettingsPrompt() {
+        const topics = state.selectedTopics.length > 0 ? state.selectedTopics.join(', ') : '다양한 음식';
+        const priceText = formatPriceText(state.minPrice, state.maxPrice);
+        return `${topics}에서 ${priceText}에 맞춰 먹기 좋은 메뉴 3가지를 추천해줘.`;
+      }
+
+      function renderPromptPreview() {
+        const previewEl = document.getElementById('settings-prompt-preview');
+        const priceText = formatPriceText(state.minPrice, state.maxPrice);
+
+        if (state.customPrompt && state.customPrompt.trim().length > 0) {
+          previewEl.textContent = state.customPrompt.trim();
+          return;
+        }
+
+        const topicsHtml = state.selectedTopics.length > 0
+          ? state.selectedTopics
+              .map((t) => `<button type="button" data-topic="${t}" aria-label="${t} 선택 해제" class="prompt-topic-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md align-middle my-0.5 mr-1 shadow-sm hover:opacity-85 active:scale-95 transition duration-state-change"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">check</span><span>${t}</span></button>`)
+              .join('')
+          : `<span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md align-middle my-0.5 mr-1">전체 메뉴</span>`;
+
+        const priceHtml = `<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-md align-middle my-0.5 mx-0.5 tabular-nums">${priceText}</span>`;
+
+        previewEl.innerHTML = `${topicsHtml}<span>에서 </span>${priceHtml}<span>에 맞춰 먹기 좋은 메뉴 3가지를 추천해줘.</span>`;
+
+        previewEl.querySelectorAll('.prompt-topic-chip').forEach((chipBtn) => {
+          chipBtn.addEventListener('click', () => {
+            const topicToRemove = chipBtn.getAttribute('data-topic');
+            state.selectedTopics = state.selectedTopics.filter((t) => t !== topicToRemove);
+            renderPrefChips();
+            syncPromptFromSelection();
+          });
+        });
+      }
+
+      function syncPromptFromSelection() {
+        state.customPrompt = '';
+        promptInput.value = buildSettingsPrompt();
+        saveState(state);
+        renderPromptPreview();
+      }
+
+      function renderPrefChips() {
+        const container = document.getElementById('pref-chips');
+        container.innerHTML = '';
+        ALL_TOPICS.forEach((topic) => {
+          const isSelected = state.selectedTopics.includes(topic);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          btn.className = isSelected
+            ? 'inline-flex items-center justify-center gap-gutter-xs min-h-[40px] px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-light-primary shadow-sm transition duration-state-change'
+            : 'inline-flex items-center justify-center gap-gutter-xs min-h-[40px] px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container transition duration-state-change';
+
+          if (isSelected) {
+            const icon = document.createElement('span');
+            icon.className = 'material-symbols-outlined text-[16px]';
+            icon.setAttribute('aria-hidden', 'true');
+            icon.textContent = 'check';
+            btn.appendChild(icon);
+          }
+
+          const span = document.createElement('span');
+          span.setAttribute('data-design-text-token', 'label-md');
+          span.className = 'font-label text-label-md';
+          span.textContent = topic;
+          btn.appendChild(span);
+
+          btn.addEventListener('click', () => {
+            if (state.selectedTopics.includes(topic)) {
+              state.selectedTopics = state.selectedTopics.filter((t) => t !== topic);
+            } else {
+              state.selectedTopics.push(topic);
+            }
+            renderPrefChips();
+            syncPromptFromSelection();
+          });
+
+          container.appendChild(btn);
+        });
+      }
+
+      function renderLikedList() {
+        const container = document.getElementById('liked-items-container');
+        container.innerHTML = '';
+
+        const items = state.likedMenus;
+
+        if (items.length === 0) {
+          const emptyCard = document.createElement('div');
+          emptyCard.className = 'bg-light-surface-container-lowest rounded-lg border border-dashed border-light-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-md';
+          emptyCard.innerHTML = `
+            <div class="w-12 h-12 rounded-full bg-light-primary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">favorite_border</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">아직 좋아요 표시한 메뉴가 없어요</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">메뉴를 추천받고 만족스러운 메뉴에 좋아요를 눌러보세요.</p>
+            </div>
+            <a href="../home/Home.html" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-xl rounded-md bg-light-primary text-light-on-primary hover:opacity-95 transition duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">메뉴 추천받으러 가기</span>
+            </a>
+          `;
+          container.appendChild(emptyCard);
+          return;
+        }
+
+        items.forEach((item) => {
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-elevated');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'elevated');
+          card.className = 'bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm p-gutter-md flex items-center justify-between gap-gutter-md';
+
+          card.innerHTML = `
+            <div class="flex items-center gap-gutter-md min-w-0 flex-1">
+              <div class="w-16 h-16 rounded-md bg-light-surface-container-low border border-dashed border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs shrink-0 text-light-on-surface-variant" aria-label="음식 이미지 자리">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">image</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">음식 이미지</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${item.name}</h3>
+                ${item.note ? `<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${item.note}</p>` : ''}
+              </div>
+            </div>
+            <div class="flex items-center shrink-0">
+              <button type="button" aria-label="${item.name} 삭제" class="delete-item-btn w-10 h-10 rounded-full text-light-error hover:bg-light-error-container/60 flex items-center justify-center transition">
+                <span class="material-symbols-outlined text-[20px]">delete_outline</span>
+              </button>
+            </div>
+          `;
+
+          card.querySelector('.delete-item-btn').addEventListener('click', () => openDeleteModal(item));
+
+          container.appendChild(card);
+        });
+      }
+
+      // Price Range & Custom Prompt Save
+      const minPriceInput = document.getElementById('min-price-input');
+      const maxPriceInput = document.getElementById('max-price-input');
+      const promptPreviewEl = document.getElementById('settings-prompt-preview');
+      const promptInput = document.getElementById('settings-prompt-input');
+      const promptEditBtnLabel = document.getElementById('settings-prompt-btn-label');
+      let isEditingPromptText = false;
+
+      minPriceInput.value = state.minPrice;
+      maxPriceInput.value = state.maxPrice;
+      promptInput.value = state.customPrompt ? state.customPrompt : buildSettingsPrompt();
+      renderPromptPreview();
+
+      minPriceInput.addEventListener('input', () => {
+        state.minPrice = minPriceInput.value.trim();
+        syncPromptFromSelection();
+      });
+
+      maxPriceInput.addEventListener('input', () => {
+        state.maxPrice = maxPriceInput.value.trim();
+        syncPromptFromSelection();
+      });
+
+      document.getElementById('settings-prompt-btn').addEventListener('click', () => {
+        isEditingPromptText = !isEditingPromptText;
+        if (isEditingPromptText) {
+          promptInput.value = state.customPrompt ? state.customPrompt : buildSettingsPrompt();
+          promptPreviewEl.classList.add('hidden');
+          promptInput.classList.remove('hidden');
+          promptEditBtnLabel.textContent = '미리보기';
+          promptInput.focus();
+        } else {
+          state.customPrompt = promptInput.value.trim();
+          saveState(state);
+          promptInput.classList.add('hidden');
+          promptPreviewEl.classList.remove('hidden');
+          promptEditBtnLabel.textContent = '직접 수정';
+          renderPromptPreview();
+        }
+      });
+
+      document.getElementById('save-settings-prompt-btn').addEventListener('click', () => {
+        if (isEditingPromptText) {
+          state.customPrompt = promptInput.value.trim();
+          isEditingPromptText = false;
+          promptInput.classList.add('hidden');
+          promptPreviewEl.classList.remove('hidden');
+          promptEditBtnLabel.textContent = '직접 수정';
+        }
+        saveState(state);
+        renderPromptPreview();
+        const toast = document.getElementById('prompt-saved-toast');
+        toast.classList.remove('opacity-0');
+        setTimeout(() => toast.classList.add('opacity-0'), 1800);
+      });
+
+      // Edit/Add Modal
+      const editModal = document.getElementById('edit-modal');
+      const editNameInput = document.getElementById('edit-menu-name');
+      const editNoteInput = document.getElementById('edit-menu-note');
+
+      function openEditModal(item) {
+        editingMenuId = item ? item.id : null;
+        document.getElementById('edit-modal-title').textContent = item ? '좋아요 메뉴 수정' : '좋아요 메뉴 추가';
+        editNameInput.value = item ? item.name : '';
+        editNoteInput.value = item ? (item.note || '') : '';
+        editModal.showModal();
+      }
+
+      document.getElementById('add-liked-btn').addEventListener('click', () => openEditModal(null));
+      document.getElementById('close-edit-modal').addEventListener('click', () => editModal.close());
+      document.getElementById('cancel-edit-modal').addEventListener('click', () => editModal.close());
+
+      document.getElementById('edit-modal-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = editNameInput.value.trim();
+        const note = editNoteInput.value.trim();
+        if (!name) return;
+
+        if (editingMenuId) {
+          const target = state.likedMenus.find((m) => m.id === editingMenuId);
+          if (target) {
+            target.name = name;
+            target.note = note;
+          }
+        } else {
+          state.likedMenus.unshift({
+            id: 'custom-' + Date.now(),
+            name,
+            tags: ['직접 추가'],
+            status: activeFilter === 'completed' ? 'completed' : 'in_progress',
+            note
+          });
+        }
+        saveState(state);
+        editModal.close();
+        renderLikedList();
+      });
+
+      // Delete Confirmation Modal
+      const deleteModal = document.getElementById('delete-modal');
+
+      function openDeleteModal(item) {
+        deletingMenuId = item.id;
+        document.getElementById('delete-modal-title').textContent = `'${item.name}'을(를) 삭제할까요?`;
+        deleteModal.showModal();
+      }
+
+      document.getElementById('cancel-delete-btn').addEventListener('click', () => deleteModal.close());
+      document.getElementById('confirm-delete-btn').addEventListener('click', () => {
+        if (deletingMenuId) {
+          state.likedMenus = state.likedMenus.filter((m) => m.id !== deletingMenuId);
+          saveState(state);
+        }
+        deletingMenuId = null;
+        deleteModal.close();
+        renderLikedList();
+      });
+
+      renderPrefChips();
+      renderLikedList();
+    })();
+  </script>
+
+
+</body></html>

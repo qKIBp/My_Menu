@@ -1,0 +1,449 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Menu — 매장찾기</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95b7b0788074c30d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FED7AA',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#FFAE3C',
+        'light-on-primary': '#1C110B',
+        'light-primary-container': '#FFF0E0',
+        'light-on-primary-container': '#552100',
+        'light-secondary': '#8F4D27',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE6',
+        'light-on-secondary-container': '#552100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFBF7',
+        'light-on-background': '#1E1B18',
+        'light-surface': '#FFFBF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF4EB',
+        'light-surface-container': '#FFE8D6',
+        'light-surface-container-high': '#FDDCCC',
+        'light-on-surface': '#1E1B18',
+        'light-on-surface-variant': '#584237',
+        'light-outline': '#8C7164',
+        'light-outline-variant': '#E6D2C5',
+        'dark-primary': '#FFB690',
+        'dark-on-primary': '#552100',
+        'dark-primary-container': '#F97316',
+        'dark-on-primary-container': '#1C110B',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#743814',
+        'dark-on-secondary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1C110B',
+        'dark-on-background': '#F6DED3',
+        'dark-surface': '#1C110B',
+        'dark-surface-container-lowest': '#160C06',
+        'dark-surface-container-low': '#251913',
+        'dark-surface-container': '#352720',
+        'dark-surface-container-high': '#45362F',
+        'dark-on-surface': '#F6DED3',
+        'dark-on-surface-variant': '#E0C0B1',
+        'dark-outline': '#A78B7D',
+        'dark-outline-variant': '#584237',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-lg mx-auto bg-light-surface md:my-gutter-xl md:rounded-xl md:border md:border-light-outline-variant/60 md:shadow-sm relative pb-28">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant/60 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md md:rounded-t-xl">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+        <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary inline-flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
+        </span>
+        <span data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface tracking-tight">My Menu</span>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Title & Search Bar -->
+      <section class="flex flex-col gap-gutter-md">
+        <div>
+          <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">근처 매장 찾기</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">추천받은 메뉴를 판매하는 주변 가게를 지도에서 확인하세요.</p>
+        </div>
+
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span class="sr-only">매장 또는 지역 검색</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-light-outline absolute left-gutter-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="store-search-input" type="search" placeholder="지역 또는 가게 이름 검색 (예: 역삼동)" class="w-full min-h-[44px] pl-10 pr-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none transition duration-state-change">
+          </div>
+        </label>
+
+        <!-- Selected Menu Filter Chips -->
+        <div id="menu-filter-chips" class="flex flex-wrap gap-gutter-sm">
+          <!-- Rendered by script -->
+        </div>
+      </section>
+
+      <!-- Map API View Card -->
+      <section aria-label="주변 매장 지도" class="flex flex-col gap-gutter-sm">
+        <div class="relative w-full h-64 rounded-lg border border-light-outline-variant/60 bg-light-surface-container-low overflow-hidden shadow-sm">
+          <!-- Clean Vector Street Map Backdrop -->
+          <svg class="w-full h-full" viewBox="0 0 400 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="400" height="260" fill="#FFF4EB"></rect>
+            <!-- Park & Blocks -->
+            <rect x="24" y="22" width="100" height="70" rx="8" fill="#FFE8D6"></rect>
+            <rect x="148" y="22" width="120" height="70" rx="8" fill="#FFE8D6"></rect>
+            <rect x="292" y="22" width="84" height="70" rx="8" fill="#DCFCE7"></rect>
+            <rect x="24" y="116" width="100" height="118" rx="8" fill="#FFE8D6"></rect>
+            <rect x="148" y="116" width="120" height="54" rx="8" fill="#FFE8D6"></rect>
+            <rect x="148" y="184" width="120" height="50" rx="8" fill="#FFE8D6"></rect>
+            <rect x="292" y="116" width="84" height="118" rx="8" fill="#FFE8D6"></rect>
+            <!-- Roads -->
+            <path d="M0 104H400" stroke="#FFFFFF" stroke-width="12"></path>
+            <path d="M136 0V260" stroke="#FFFFFF" stroke-width="12"></path>
+            <path d="M280 0V260" stroke="#FFFFFF" stroke-width="10"></path>
+            <path d="M0 176H280" stroke="#FFFFFF" stroke-width="8"></path>
+            <!-- Current User Location Pulse -->
+            <circle cx="136" cy="104" r="14" fill="#FED7AA" fill-opacity="0.45"></circle>
+            <circle cx="136" cy="104" r="6" fill="#FB923C" stroke="#FFFFFF" stroke-width="2"></circle>
+          </svg>
+
+          <!-- Interactive Store Pins -->
+          <div id="map-pins-layer" class="absolute inset-0 pointer-events-none">
+            <!-- Pins injected by script -->
+          </div>
+
+          <!-- Top Right My Location Button -->
+          <button id="my-location-btn" type="button" aria-label="현재 위치로 이동" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex items-center justify-center text-light-primary hover:bg-light-primary-container transition duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">my_location</span>
+          </button>
+
+          <!-- Bottom Map Overlay Pill -->
+          <div class="absolute bottom-3 left-3 right-3 bg-light-surface-container-lowest/95 border border-light-outline-variant/60 rounded-md px-gutter-md py-gutter-sm shadow-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">near_me</span>
+              <span id="map-active-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">현재 위치 반경 1km 내 매장 3곳</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary shrink-0">Map API</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nearby Store List -->
+      <section aria-labelledby="stores-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="stores-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">근처 추천 매장</h2>
+          <span id="store-count-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">총 3곳</span>
+        </div>
+
+        <div id="stores-list" class="grid grid-cols-1 gap-gutter-md">
+          <!-- Store cards rendered by script -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="주요 메뉴" class="fixed bottom-0 inset-x-0 z-30 max-w-lg mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/60 px-gutter-md py-gutter-xs grid grid-cols-3 gap-gutter-xs md:rounded-b-xl">
+      <a href="../home/Home.html" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low transition duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">홈</span>
+      </a>
+      <a href="StoreFinder.html" aria-current="page" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-primary-container bg-light-primary-container">
+        <span class="material-symbols-outlined text-[22px] text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">매장찾기</span>
+      </a>
+      <a href="../settings/Settings.html" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low transition duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">tune</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">개인 설정</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const MENUS = ['매콤한 김치찌개', '바삭한 치즈 돈카츠', '매콤달콤 로제 떡볶이', '얼큰한 마라탕'];
+
+      const STORES_DB = {
+        '매콤한 김치찌개': [
+          { id: 's1', name: '정성 김치찌개 본점', distance: '280m', rating: '4.8', price: '9,000원', status: '영업 중', address: '테헤란로 12길 18', x: '28%', y: '34%' },
+          { id: 's2', name: '엄마손 생고기 김치찌개', distance: '450m', rating: '4.6', price: '9,500원', status: '영업 중', address: '역삼로 4길 22', x: '62%', y: '26%' },
+          { id: 's3', name: '백채 한식당', distance: '620m', rating: '4.5', price: '8,500원', status: '15분 뒤 마감', address: '논현로 85길 7', x: '74%', y: '62%' }
+        ],
+        '바삭한 치즈 돈카츠': [
+          { id: 's4', name: '카츠야 프리미엄', distance: '210m', rating: '4.9', price: '11,500원', status: '영업 중', address: '테헤란로 14길 9', x: '48%', y: '30%' },
+          { id: 's5', name: '하루 돈카츠', distance: '510m', rating: '4.7', price: '10,000원', status: '영업 중', address: '강남대로 94길 15', x: '24%', y: '64%' },
+          { id: 's6', name: '미소카츠', distance: '790m', rating: '4.5', price: '9,800원', status: '영업 중', address: '봉은사로 6길 30', x: '70%', y: '48%' }
+        ],
+        '매콤달콤 로제 떡볶이': [
+          { id: 's7', name: '배떡 로제분식', distance: '320m', rating: '4.7', price: '9,000원', status: '영업 중', address: '역삼로 10길 5', x: '38%', y: '42%' },
+          { id: 's8', name: '청년다방 역삼점', distance: '540m', rating: '4.6', price: '11,000원', status: '영업 중', address: '테헤란로 20길 11', x: '66%', y: '56%' },
+          { id: 's9', name: '신전떡볶이 스쿨점', distance: '680m', rating: '4.4', price: '7,500원', status: '영업 중', address: '논현로 79길 14', x: '22%', y: '30%' }
+        ],
+        '얼큰한 마라탕': [
+          { id: 's10', name: '탕화쿵푸 마라탕', distance: '260m', rating: '4.8', price: '10,500원', status: '영업 중', address: '강남대로 98길 12', x: '54%', y: '38%' },
+          { id: 's11', name: '라화쿵부 마라', distance: '490m', rating: '4.6', price: '9,900원', status: '영업 중', address: '테헤란로 8길 27', x: '30%', y: '58%' },
+          { id: 's12', name: '신룽푸 마라탕', distance: '720m', rating: '4.5', price: '10,000원', status: '영업 중', address: '역삼로 18길 4', x: '76%', y: '34%' }
+        ]
+      };
+
+      function updateLikedBadge() {
+        const badge = document.getElementById('header-liked-count');
+        if (!badge) return;
+        try {
+          const raw = localStorage.getItem('mymenu_state');
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed.likedMenus)) {
+              badge.textContent = `좋아요 ${parsed.likedMenus.length}`;
+            }
+          }
+        } catch (e) {}
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const paramMenu = params.get('menu');
+      let activeMenu = MENUS.includes(paramMenu) ? paramMenu : MENUS[0];
+      let selectedStoreId = STORES_DB[activeMenu][0].id;
+      let searchQuery = '';
+
+      function renderMenuChips() {
+        const container = document.getElementById('menu-filter-chips');
+        container.innerHTML = '';
+        MENUS.forEach((menu) => {
+          const isSelected = menu === activeMenu;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('data-component-id', isSelected ? 'chip-filter-selected' : 'chip-filter');
+          btn.setAttribute('data-component-type', 'chip');
+          btn.setAttribute('data-component-variant', 'filter');
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          btn.className = isSelected
+            ? 'inline-flex items-center justify-center min-h-10 px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-light-primary shadow-sm transition duration-state-change'
+            : 'inline-flex items-center justify-center min-h-10 px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition duration-state-change';
+
+          const span = document.createElement('span');
+          span.setAttribute('data-design-text-token', 'label-md');
+          span.className = 'font-label text-label-md';
+          span.textContent = menu;
+          btn.appendChild(span);
+
+          btn.addEventListener('click', () => {
+            activeMenu = menu;
+            selectedStoreId = STORES_DB[activeMenu][0].id;
+            renderAll();
+          });
+          container.appendChild(btn);
+        });
+      }
+
+      function renderPinsAndList() {
+        const allStores = STORES_DB[activeMenu] || [];
+        const stores = searchQuery
+          ? allStores.filter((s) => s.name.includes(searchQuery) || s.address.includes(searchQuery))
+          : allStores;
+
+        const pinsLayer = document.getElementById('map-pins-layer');
+        pinsLayer.innerHTML = '';
+
+        stores.forEach((store) => {
+          const isSelected = store.id === selectedStoreId;
+          const pin = document.createElement('button');
+          pin.type = 'button';
+          pin.style.left = store.x;
+          pin.style.top = store.y;
+          pin.className = `pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full shadow-md border transition duration-state-change ${
+            isSelected
+              ? 'bg-light-primary text-light-on-primary border-light-on-primary scale-105 z-10'
+              : 'bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:bg-light-primary-container'
+          }`;
+          pin.innerHTML = `
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+            <span class="font-label text-label-md">${store.name.split(' ')[0]}</span>
+          `;
+          pin.addEventListener('click', () => {
+            selectedStoreId = store.id;
+            renderPinsAndList();
+          });
+          pinsLayer.appendChild(pin);
+        });
+
+        const selectedStore = stores.find((s) => s.id === selectedStoreId) || stores[0];
+        document.getElementById('map-active-label').textContent = selectedStore
+          ? `${selectedStore.name} (${selectedStore.distance})`
+          : '검색된 매장이 없습니다';
+        document.getElementById('store-count-label').textContent = `총 ${stores.length}곳`;
+
+        const list = document.getElementById('stores-list');
+        list.innerHTML = '';
+
+        if (stores.length === 0) {
+          list.innerHTML = `
+            <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[32px] text-light-outline" aria-hidden="true">storefront</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">조건에 맞는 매장이 없어요</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">검색어를 지우거나 다른 메뉴를 선택해 보세요.</p>
+            </div>
+          `;
+          return;
+        }
+
+        stores.forEach((store) => {
+          const isSelected = store.id === selectedStoreId;
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = `bg-light-surface-container-lowest rounded-lg border p-gutter-lg flex flex-col gap-gutter-md shadow-sm transition duration-state-change ${
+            isSelected ? 'border-light-primary ring-2 ring-light-primary/15' : 'border-light-outline-variant/60'
+          }`;
+
+          card.innerHTML = `
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-20 h-20 rounded-md bg-light-surface-container-low border border-dashed border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs shrink-0 text-light-on-surface-variant" aria-label="매장 이미지 자리">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">storefront</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">매장 이미지</span>
+              </div>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">${store.name}</h3>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">${store.status}</span>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-md shrink-0 tabular-nums">${store.distance}</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${store.address}</p>
+                <div class="flex items-center gap-gutter-lg text-body-md text-light-on-surface-variant">
+                  <span class="inline-flex items-center gap-gutter-xs tabular-nums">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">${store.rating}</span>
+                  </span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">대표 메뉴 ${store.price}</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <button type="button" class="select-pin-btn min-h-[40px] px-gutter-md rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">지도에서 보기</span>
+              </button>
+              <button type="button" class="directions-btn inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-lg rounded-md bg-light-primary text-light-on-primary hover:opacity-95 transition duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">길찾기</span>
+              </button>
+            </footer>
+          `;
+
+          card.querySelector('.select-pin-btn').addEventListener('click', () => {
+            selectedStoreId = store.id;
+            renderPinsAndList();
+          });
+
+          card.querySelector('.directions-btn').addEventListener('click', (e) => {
+            const btnLabel = e.currentTarget.querySelector('span[data-design-text-token]');
+            btnLabel.textContent = '경로 안내 중';
+            setTimeout(() => { btnLabel.textContent = '길찾기'; }, 1500);
+          });
+
+          list.appendChild(card);
+        });
+      }
+
+      function renderAll() {
+        updateLikedBadge();
+        renderMenuChips();
+        renderPinsAndList();
+      }
+
+      document.getElementById('store-search-input').addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim();
+        renderPinsAndList();
+      });
+
+      document.getElementById('my-location-btn').addEventListener('click', () => {
+        document.getElementById('map-active-label').textContent = '현재 위치 기준으로 새로고침했어요';
+      });
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,596 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Menu — 홈 / 메뉴추천</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95b7b0788074c30d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FED7AA',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#FFAE3C',
+        'light-on-primary': '#1C110B',
+        'light-primary-container': '#FFF0E0',
+        'light-on-primary-container': '#552100',
+        'light-secondary': '#8F4D27',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE6',
+        'light-on-secondary-container': '#552100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFBF7',
+        'light-on-background': '#1E1B18',
+        'light-surface': '#FFFBF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF4EB',
+        'light-surface-container': '#FFE8D6',
+        'light-surface-container-high': '#FDDCCC',
+        'light-on-surface': '#1E1B18',
+        'light-on-surface-variant': '#584237',
+        'light-outline': '#8C7164',
+        'light-outline-variant': '#E6D2C5',
+        'dark-primary': '#FFB690',
+        'dark-on-primary': '#552100',
+        'dark-primary-container': '#F97316',
+        'dark-on-primary-container': '#1C110B',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#743814',
+        'dark-on-secondary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1C110B',
+        'dark-on-background': '#F6DED3',
+        'dark-surface': '#1C110B',
+        'dark-surface-container-lowest': '#160C06',
+        'dark-surface-container-low': '#251913',
+        'dark-surface-container': '#352720',
+        'dark-surface-container-high': '#45362F',
+        'dark-on-surface': '#F6DED3',
+        'dark-on-surface-variant': '#E0C0B1',
+        'dark-outline': '#A78B7D',
+        'dark-outline-variant': '#584237',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.45); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-lg mx-auto bg-light-surface md:my-gutter-xl md:rounded-xl md:border md:border-light-outline-variant/60 md:shadow-sm relative pb-28">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant/60 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md md:rounded-t-xl">
+      <a href="Home.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+        <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary inline-flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
+        </span>
+        <span data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface tracking-tight">My Menu</span>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Step 1 & 2 Unified: Topic Multi-Select + Live AI Prompt -->
+      <section aria-labelledby="topics-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h1 id="topics-heading" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">오늘 어떤 메뉴가 끌리나요?</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">주제를 고르면 아래 AI 프롬프트가 자동으로 만들어져요.</p>
+          </div>
+          <span id="selected-count-badge" data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container bg-light-primary-container px-gutter-md py-gutter-xs rounded-full shrink-0 tabular-nums">2개 선택됨</span>
+        </div>
+
+        <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm p-gutter-lg flex flex-col gap-gutter-lg">
+          <!-- 음식 종류 -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">음식 종류</h2>
+            <div id="cuisine-chips" class="flex flex-wrap gap-gutter-sm">
+              <!-- Chips rendered by script -->
+            </div>
+          </div>
+
+          <!-- 맛과 기분 -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant/40">
+            <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">맛과 기분</h2>
+            <div id="taste-chips" class="flex flex-wrap gap-gutter-sm">
+              <!-- Chips rendered by script -->
+            </div>
+          </div>
+
+          <!-- 희망 가격대 -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant/40">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 id="home-price-heading" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">희망 가격대</h2>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">직접 입력</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex-1 relative flex items-center">
+                <input id="home-min-price-input" type="number" inputmode="numeric" min="0" step="1000" value="5000" placeholder="최소" aria-label="최소 가격 (원)" class="w-full min-h-[44px] pl-gutter-md pr-8 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none transition duration-state-change">
+                <span class="absolute right-3 font-label text-label-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">원</span>
+              </div>
+              <span class="font-title text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">~</span>
+              <div class="flex-1 relative flex items-center">
+                <input id="home-max-price-input" type="number" inputmode="numeric" min="0" step="1000" value="12000" placeholder="최대" aria-label="최대 가격 (원)" class="w-full min-h-[44px] pl-gutter-md pr-8 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface tabular-nums placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none transition duration-state-change">
+                <span class="absolute right-3 font-label text-label-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">원</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 이어진 AI 프롬프트 영역 -->
+          <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant/40">
+            <div class="flex items-center justify-between gap-gutter-sm flex-wrap">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">auto_awesome</span>
+                <h2 id="prompt-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">AI 추천 프롬프트</h2>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <button id="sync-prompt-btn" type="button" class="hidden inline-flex items-center justify-center gap-gutter-xs min-h-[36px] px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface transition duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">refresh</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">주제로 다시 생성</span>
+                </button>
+                <!-- COMPONENT: button-with-icon -->
+                <button id="open-prompt-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-md bg-light-primary-container text-light-on-primary-container hover:opacity-90 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit_note</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">프롬프트 수정</span>
+                </button>
+              </div>
+            </div>
+
+            <p id="prompt-preview-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface bg-light-surface-container-low rounded-md border border-light-outline-variant/50 p-gutter-md leading-loose">
+              한식, 매운것 위주로 부담 없이 먹기 좋은 오늘의 추천 메뉴 3가지를 알려줘.
+            </p>
+
+            <!-- COMPONENT: button-primary -->
+            <button id="recommend-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">이 프롬프트로 메뉴 추천받기</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 3: Recommended Menu Results -->
+      <section aria-labelledby="results-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="results-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">추천된 메뉴</h2>
+          <span id="results-subtitle" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">마음에 들면 좋아요를 눌러 저장하세요</span>
+        </div>
+
+        <div id="recommendations-list" class="grid grid-cols-1 gap-gutter-md">
+          <!-- Cards rendered by script -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="주요 메뉴" class="fixed bottom-0 inset-x-0 z-30 max-w-lg mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant/60 px-gutter-md py-gutter-xs grid grid-cols-3 gap-gutter-xs md:rounded-b-xl">
+      <a href="Home.html" aria-current="page" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-primary-container bg-light-primary-container">
+        <span class="material-symbols-outlined text-[22px] text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">홈</span>
+      </a>
+      <a href="../store-finder/StoreFinder.html" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low transition duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">location_on</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">매장찾기</span>
+      </a>
+      <a href="../settings/Settings.html" class="flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low transition duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">tune</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">개인 설정</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Prompt Editor Modal -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="prompt-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="prompt-modal-title" class="w-[calc(100%-32px)] max-w-md rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-xl p-gutter-xl text-light-on-surface">
+    <div class="flex flex-col gap-gutter-lg">
+      <header class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <h2 id="prompt-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">AI 프롬프트 만들기</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">AI에게 전달할 음식 조건이나 예산, 상황을 자유롭게 수정하세요.</p>
+        </div>
+        <button id="close-prompt-modal" type="button" aria-label="닫기" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </header>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <label for="prompt-textarea" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">프롬프트 내용</label>
+        <textarea id="prompt-textarea" rows="4" placeholder="예: 1만원 이하로 매콤하고 든든한 점심 메뉴 추천해줘." class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+        <div class="flex flex-wrap gap-gutter-xs">
+          <button type="button" class="quick-preset px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant text-label-md hover:bg-light-primary-container hover:text-light-on-primary-container transition" data-preset="1만원 이하 가성비 좋은">+ 1만원 이하</button>
+          <button type="button" class="quick-preset px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant text-label-md hover:bg-light-primary-container hover:text-light-on-primary-container transition" data-preset="혼자 먹기 편한">+ 혼밥 가능</button>
+          <button type="button" class="quick-preset px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant text-label-md hover:bg-light-primary-container hover:text-light-on-primary-container transition" data-preset="빠르게 나오는">+ 빠른 식사</button>
+        </div>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm">
+        <button id="cancel-prompt-btn" type="button" class="min-h-[44px] px-gutter-lg rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">취소</span>
+        </button>
+        <button id="save-prompt-btn" type="button" class="min-h-[44px] px-gutter-xl rounded-md bg-light-primary text-light-on-primary hover:opacity-95 transition">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">적용하기</span>
+        </button>
+      </footer>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      const CUISINES = ['한식', '일식', '중식', '양식', '분식'];
+      const TASTES = ['매운것', '달달한것', '짠것', '담백한것', '따뜻한 국물'];
+
+      const MENU_CATALOG = [
+        { id: 'kimchi-stew', name: '매콤한 김치찌개', tags: ['한식', '매운것', '따뜻한 국물'], desc: '잘 익은 김치와 돼지고기로 깊고 얼큰한 맛을 낸 든든한 한 끼예요.' },
+        { id: 'cheese-katsu', name: '바삭한 치즈 돈카츠', tags: ['일식', '담백한것', '짠것'], desc: '고소한 모짜렐라 치즈가 가득 들어있어 누구나 좋아할 인기 메뉴예요.' },
+        { id: 'rose-tteok', name: '매콤달콤 로제 떡볶이', tags: ['분식', '매운것', '달달한것'], desc: '부드러운 크림과 매콤한 소스가 어우러져 친구와 함께 먹기 좋아요.' },
+        { id: 'mara-tang', name: '얼큰한 마라탕', tags: ['중식', '매운것', '따뜻한 국물'], desc: '원하는 재료를 골라 담고 얼얼한 국물로 스트레스를 풀기 딱 좋아요.' },
+        { id: 'cream-pasta', name: '베이컨 크림 파스타', tags: ['양식', '담백한것', '짠것'], desc: '고소한 크림 소스와 짭짤한 베이컨이 조화로운 깔끔한 양식 메뉴예요.' },
+        { id: 'bulgogi-bowl', name: '달달한 소불고기 덮밥', tags: ['한식', '달달한것', '짠것'], desc: '단짠 양념의 부드러운 소고기를 밥과 함께 간편하게 즐길 수 있어요.' }
+      ];
+
+      const DEFAULT_STATE = {
+        selectedTopics: ['한식', '매운것'],
+        minPrice: '5000',
+        maxPrice: '12000',
+        customPrompt: '',
+        likedMenus: [
+          { id: 'kimchi-stew', name: '매콤한 김치찌개', tags: ['한식', '매운것'], status: 'in_progress', note: '학교 앞 김치찌개집 가보기' },
+          { id: 'cheese-katsu', name: '바삭한 치즈 돈카츠', tags: ['일식', '담백한것'], status: 'in_progress', note: '점심 특선으로 추천받음' }
+        ]
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem('mymenu_state');
+          if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+          const parsed = JSON.parse(raw);
+          return {
+            selectedTopics: Array.isArray(parsed.selectedTopics) ? parsed.selectedTopics : DEFAULT_STATE.selectedTopics,
+            minPrice: typeof parsed.minPrice === 'string' ? parsed.minPrice : DEFAULT_STATE.minPrice,
+            maxPrice: typeof parsed.maxPrice === 'string' ? parsed.maxPrice : DEFAULT_STATE.maxPrice,
+            customPrompt: typeof parsed.customPrompt === 'string' ? parsed.customPrompt : '',
+            likedMenus: Array.isArray(parsed.likedMenus) ? parsed.likedMenus : DEFAULT_STATE.likedMenus
+          };
+        } catch (e) {
+          return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        }
+      }
+
+      function saveState(state) {
+        try {
+          localStorage.setItem('mymenu_state', JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      let state = loadState();
+
+      function formatPriceText(minVal, maxVal) {
+        const hasMin = minVal !== '' && !Number.isNaN(Number(minVal));
+        const hasMax = maxVal !== '' && !Number.isNaN(Number(maxVal));
+        if (hasMin && hasMax) {
+          return `${Number(minVal).toLocaleString()}원 ~ ${Number(maxVal).toLocaleString()}원`;
+        }
+        if (hasMin) {
+          return `${Number(minVal).toLocaleString()}원 이상`;
+        }
+        if (hasMax) {
+          return `${Number(maxVal).toLocaleString()}원 이하`;
+        }
+        return '원하는 가격';
+      }
+
+      function buildPromptText() {
+        if (state.customPrompt && state.customPrompt.trim().length > 0) {
+          return state.customPrompt.trim();
+        }
+        const topics = state.selectedTopics.length > 0 ? state.selectedTopics.join(', ') : '다양한 음식';
+        const priceText = formatPriceText(state.minPrice, state.maxPrice);
+        return `${topics}에서 ${priceText}에 맞춰 먹기 좋은 메뉴 3가지를 추천해줘.`;
+      }
+
+      function renderChips(containerId, items) {
+        const container = document.getElementById(containerId);
+        container.innerHTML = '';
+        items.forEach((label) => {
+          const isSelected = state.selectedTopics.includes(label);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('data-component-id', isSelected ? 'chip-filter-selected' : 'chip-filter');
+          btn.setAttribute('data-component-type', 'chip');
+          btn.setAttribute('data-component-variant', 'filter');
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          btn.className = isSelected
+            ? 'inline-flex items-center justify-center gap-gutter-xs min-h-[40px] px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary border border-light-primary shadow-sm active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change'
+            : 'inline-flex items-center justify-center gap-gutter-xs min-h-[40px] px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change';
+
+          if (isSelected) {
+            const icon = document.createElement('span');
+            icon.className = 'material-symbols-outlined text-[18px]';
+            icon.setAttribute('aria-hidden', 'true');
+            icon.textContent = 'check';
+            btn.appendChild(icon);
+          }
+
+          const span = document.createElement('span');
+          span.setAttribute('data-design-text-token', 'label-lg');
+          span.className = 'font-label text-label-lg';
+          span.textContent = label;
+          btn.appendChild(span);
+
+          btn.addEventListener('click', () => {
+            if (state.selectedTopics.includes(label)) {
+              state.selectedTopics = state.selectedTopics.filter((t) => t !== label);
+            } else {
+              state.selectedTopics.push(label);
+            }
+            state.customPrompt = '';
+            saveState(state);
+            renderAll();
+          });
+
+          container.appendChild(btn);
+        });
+      }
+
+      function getRecommendedMenus() {
+        if (state.selectedTopics.length === 0) return MENU_CATALOG.slice(0, 3);
+        const scored = MENU_CATALOG.map((item) => {
+          const matchCount = item.tags.filter((t) => state.selectedTopics.includes(t)).length;
+          return { item, matchCount };
+        });
+        scored.sort((a, b) => b.matchCount - a.matchCount);
+        return scored.slice(0, 3).map((s) => s.item);
+      }
+
+      function isLiked(menuId) {
+        return state.likedMenus.some((m) => m.id === menuId);
+      }
+
+      function toggleLike(menu) {
+        if (isLiked(menu.id)) {
+          state.likedMenus = state.likedMenus.filter((m) => m.id !== menu.id);
+        } else {
+          state.likedMenus.unshift({
+            id: menu.id,
+            name: menu.name,
+            tags: menu.tags.slice(0, 2),
+            status: 'in_progress',
+            note: '홈에서 좋아요 저장됨'
+          });
+        }
+        saveState(state);
+        renderHeaderAndRecommendations();
+      }
+
+      function renderHeaderAndRecommendations() {
+        const list = document.getElementById('recommendations-list');
+        const menus = getRecommendedMenus();
+        list.innerHTML = '';
+
+        menus.forEach((menu) => {
+          const liked = isLiked(menu.id);
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 shadow-sm p-gutter-lg flex flex-col gap-gutter-md';
+
+          const tagsHtml = menu.tags
+            .map((t) => `<span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">${t}</span>`)
+            .join('');
+
+          card.innerHTML = `
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-20 h-20 rounded-md bg-light-surface-container-low border border-dashed border-light-outline-variant flex flex-col items-center justify-center gap-gutter-xs shrink-0 text-light-on-surface-variant" aria-label="대표 이미지 자리">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">image</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">대표 이미지</span>
+              </div>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">${menu.name}</h3>
+                  <button
+                    type="button"
+                    aria-label="${liked ? '좋아요 취소' : '좋아요 저장'}"
+                    aria-pressed="${liked}"
+                    class="like-toggle-btn inline-flex items-center justify-center w-11 h-11 rounded-full shrink-0 transition duration-state-change ${liked ? 'bg-light-error-container text-light-error' : 'bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-primary-container hover:text-light-on-primary-container'}"
+                  >
+                    <span class="material-symbols-outlined text-[22px]" ${liked ? 'style="font-variation-settings: \'FILL\' 1;"' : ''}>favorite</span>
+                  </button>
+                </div>
+                <div class="flex flex-wrap gap-gutter-xs">${tagsHtml}</div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">${menu.desc}</p>
+              </div>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">
+                ${liked ? '좋아요 목록에 저장됨' : ''}
+              </span>
+              <a
+                href="../store-finder/StoreFinder.html?menu=${encodeURIComponent(menu.name)}"
+                class="inline-flex items-center justify-center gap-gutter-xs min-h-[40px] px-gutter-lg rounded-md bg-light-primary text-light-on-primary hover:opacity-95 active:scale-[0.98] transition duration-state-change"
+              >
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">근처 매장 찾기</span>
+              </a>
+            </footer>
+          `;
+
+          card.querySelector('.like-toggle-btn').addEventListener('click', () => toggleLike(menu));
+          list.appendChild(card);
+        });
+      }
+
+      const homeMinPriceInput = document.getElementById('home-min-price-input');
+      const homeMaxPriceInput = document.getElementById('home-max-price-input');
+      homeMinPriceInput.value = state.minPrice;
+      homeMaxPriceInput.value = state.maxPrice;
+
+      homeMinPriceInput.addEventListener('input', () => {
+        state.minPrice = homeMinPriceInput.value.trim();
+        state.customPrompt = '';
+        saveState(state);
+        renderAll();
+      });
+
+      homeMaxPriceInput.addEventListener('input', () => {
+        state.maxPrice = homeMaxPriceInput.value.trim();
+        state.customPrompt = '';
+        saveState(state);
+        renderAll();
+      });
+
+      function renderAll() {
+        renderChips('cuisine-chips', CUISINES);
+        renderChips('taste-chips', TASTES);
+        document.getElementById('selected-count-badge').textContent = `${state.selectedTopics.length}개 선택됨`;
+
+        const previewEl = document.getElementById('prompt-preview-text');
+        const syncBtn = document.getElementById('sync-prompt-btn');
+
+        if (state.customPrompt && state.customPrompt.trim().length > 0) {
+          previewEl.textContent = state.customPrompt.trim();
+          syncBtn.classList.remove('hidden');
+        } else {
+          syncBtn.classList.add('hidden');
+          const priceText = formatPriceText(state.minPrice, state.maxPrice);
+          const topicsHtml = state.selectedTopics.length > 0
+            ? state.selectedTopics
+                .map((t) => `<button type="button" data-topic="${t}" aria-label="${t} 선택 해제" class="home-prompt-topic-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md align-middle my-0.5 mr-1 shadow-sm hover:opacity-85 active:scale-95 transition duration-state-change"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">check</span><span>${t}</span></button>`)
+                .join('')
+            : `<span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md align-middle my-0.5 mr-1">전체 메뉴</span>`;
+          const priceHtml = `<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-md align-middle my-0.5 mx-0.5 tabular-nums">${priceText}</span>`;
+
+          previewEl.innerHTML = `${topicsHtml}<span>에서 </span>${priceHtml}<span>에 맞춰 먹기 좋은 메뉴 3가지를 추천해줘.</span>`;
+
+          previewEl.querySelectorAll('.home-prompt-topic-chip').forEach((chipBtn) => {
+            chipBtn.addEventListener('click', () => {
+              const topicToRemove = chipBtn.getAttribute('data-topic');
+              state.selectedTopics = state.selectedTopics.filter((t) => t !== topicToRemove);
+              state.customPrompt = '';
+              saveState(state);
+              renderAll();
+            });
+          });
+        }
+
+        renderHeaderAndRecommendations();
+      }
+
+      // Prompt Modal Logic
+      const promptModal = document.getElementById('prompt-modal');
+      const promptTextarea = document.getElementById('prompt-textarea');
+
+      function openPromptModal() {
+        promptTextarea.value = buildPromptText();
+        promptModal.showModal();
+      }
+
+      document.getElementById('open-prompt-btn').addEventListener('click', openPromptModal);
+      document.getElementById('close-prompt-modal').addEventListener('click', () => promptModal.close());
+      document.getElementById('cancel-prompt-btn').addEventListener('click', () => promptModal.close());
+
+      document.getElementById('sync-prompt-btn').addEventListener('click', () => {
+        state.customPrompt = '';
+        saveState(state);
+        renderAll();
+      });
+
+      document.querySelectorAll('.quick-preset').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const snippet = btn.getAttribute('data-preset');
+          promptTextarea.value = `${snippet} ${promptTextarea.value}`.trim();
+          promptTextarea.focus();
+        });
+      });
+
+      document.getElementById('save-prompt-btn').addEventListener('click', () => {
+        state.customPrompt = promptTextarea.value.trim();
+        saveState(state);
+        promptModal.close();
+        renderAll();
+      });
+
+      document.getElementById('recommend-btn').addEventListener('click', () => {
+        renderHeaderAndRecommendations();
+        document.getElementById('results-heading').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>
