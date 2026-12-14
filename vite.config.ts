@@ -12,7 +12,13 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'icon.svg'],
+        includeAssets: [
+          'favicon.ico',
+          'favicon-32x32.png',
+          'favicon-16x16.png',
+          'apple-touch-icon.png',
+          'icon.svg',
+        ],
         manifest: {
           id: '/',
           name: 'My Menu — 내 취향 맞춤 메뉴 추천 & 근처 매장 찾기',

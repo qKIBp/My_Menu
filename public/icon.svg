@@ -1,20 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFBC58" />
-      <stop offset="100%" stop-color="#F59E0B" />
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFBE55" />
+      <stop offset="100%" stop-color="#F59A1A" />
     </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg-grad)" />
-  <circle cx="256" cy="256" r="144" fill="#FFFBF7" fill-opacity="0.94" />
-  <circle cx="256" cy="256" r="112" fill="none" stroke="#E6D2C5" stroke-width="6" />
-  <!-- Fork (left) -->
+  <!-- Warm Amber Rounded App Tile -->
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#bg-grad)" />
+  <!-- Subtle Cream Dish Highlight Ring -->
+  <circle cx="256" cy="256" r="176" fill="#FFFBF7" fill-opacity="0.24" />
+  <circle cx="256" cy="256" r="154" fill="#FFFBF7" />
+  <!-- Crossed Spoon & Fork Emblem matching My Menu restaurant_menu brand mark (#1C110B) -->
   <g fill="#1C110B">
-    <rect x="200" y="170" width="10" height="62" rx="5" />
-    <rect x="218" y="170" width="10" height="62" rx="5" />
-    <rect x="236" y="170" width="10" height="62" rx="5" />
-    <path d="M200 222 C200 248 214 256 218 260 L218 334 C218 340.6 223.4 346 230 346 C236.6 346 242 340.6 242 334 L242 260 C246 256 246 248 246 222 Z" />
-    <!-- Knife (right) -->
-    <path d="M294 170 C278 170 268 188 268 216 L268 258 C268 264 273 268 279 268 L284 268 L284 334 C284 340.6 289.4 346 296 346 C302.6 346 308 340.6 308 334 L308 184 C308 176.3 301.7 170 294 170 Z" />
+    <!-- Spoon (top-left bowl to bottom-right handle) -->
+    <g transform="translate(256, 256) rotate(-45)">
+      <ellipse cx="0" cy="-78" rx="30" ry="42" />
+      <rect x="-12" y="-44" width="24" height="162" rx="12" />
+    </g>
+    <!-- Fork (top-right tines to bottom-left handle) -->
+    <g transform="translate(256, 256) rotate(45)">
+      <rect x="-32" y="-118" width="14" height="56" rx="7" />
+      <rect x="-7" y="-118" width="14" height="56" rx="7" />
+      <rect x="18" y="-118" width="14" height="56" rx="7" />
+      <path d="M-32 -70 C-32 -44 -14 -36 -12 -30 L-12 106 C-12 112.6 -6.6 118 0 118 C6.6 118 12 112.6 12 106 L12 -30 C14 -36 32 -44 32 -70 Z" />
+    </g>
   </g>
 </svg>

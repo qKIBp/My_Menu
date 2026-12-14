@@ -120,6 +120,10 @@ export function SettingsView({
   const parsedMaxPrice = parsePriceNumber(state.settingsMaxPrice);
   const isMaxBelowMinDraft =
     parsedMinPrice !== null && parsedMaxPrice !== null && parsedMaxPrice < parsedMinPrice;
+  const isSettingsPromptModified = isEditingPrompt
+    ? draftPrompt.trim() !== autoPromptText.trim()
+    : state.settingsCustomPrompt.trim().length > 0 &&
+      state.settingsCustomPrompt.trim() !== autoPromptText.trim();
 
   const triggerToast = (message: string, durationMs = 2200) => {
     setUndoDeleted(null);
@@ -390,19 +394,18 @@ export function SettingsView({
           <div className="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant/40">
             <div className="min-h-[36px] flex items-center justify-between gap-gutter-xs flex-wrap">
               <span className="font-label text-label-lg text-light-on-surface-variant">기본 프롬프트</span>
-              {state.settingsCustomPrompt.trim().length > 0 && (
-                <button
-                  type="button"
-                  onMouseDown={(e) => e.preventDefault()}
-                  onClick={handleResetSettingsPrompt}
-                  className="inline-flex items-center justify-center gap-gutter-xs min-h-[36px] px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface transition duration-state-change cursor-pointer ml-auto"
-                >
-                  <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
-                    refresh
-                  </span>
-                  <span className="font-label text-label-md whitespace-nowrap">주제로 다시 생성</span>
-                </button>
-              )}
+              <button
+                type="button"
+                disabled={!isSettingsPromptModified}
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={handleResetSettingsPrompt}
+                className="inline-flex items-center justify-center gap-gutter-xs min-h-[36px] px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface active:scale-[0.98] disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:text-light-on-surface-variant disabled:active:scale-100 transition duration-state-change cursor-pointer ml-auto"
+              >
+                <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
+                  refresh
+                </span>
+                <span className="font-label text-label-md whitespace-nowrap">주제로 다시 생성</span>
+              </button>
             </div>
 
             {isEditingPrompt ? (

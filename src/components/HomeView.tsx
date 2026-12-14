@@ -506,59 +506,38 @@ export function HomeView({
 
             {/* 추천 프롬프트 액션 영역 */}
             <div className="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant/40">
-              <div className="flex items-center justify-between gap-1.5 flex-wrap">
-                <div className="flex items-center gap-1.5 flex-wrap">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setIsEditingPrompt(false);
-                      setDraftPrompt('');
-                      onApplyPreferencesToHome();
-                    }}
-                    className="h-[34px] inline-flex items-center justify-center gap-1 px-2.5 sm:px-3 rounded-md bg-light-primary text-light-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change cursor-pointer shrink-0"
-                  >
-                    <span className="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">
-                      tune
-                    </span>
-                    <span className="font-label text-[12px] font-semibold leading-none whitespace-nowrap">
-                      설정된 선호 추천
-                    </span>
-                  </button>
+              <div className="flex items-center justify-between gap-gutter-xs">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsEditingPrompt(false);
+                    setDraftPrompt('');
+                    onApplyPreferencesToHome();
+                  }}
+                  className="h-[34px] inline-flex items-center justify-center gap-1 px-2.5 sm:px-3 rounded-md bg-light-primary text-light-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change cursor-pointer shrink-0"
+                >
+                  <span className="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">
+                    tune
+                  </span>
+                  <span className="font-label text-[12px] font-semibold leading-none whitespace-nowrap">
+                    설정된 선호 추천
+                  </span>
+                </button>
 
-                  <button
-                    type="button"
-                    onMouseDown={(e) => e.preventDefault()}
-                    onClick={() => {
-                      setIsEditingPrompt(false);
-                      setDraftPrompt('');
-                      onRandomizeConditions();
-                    }}
-                    className="h-[34px] inline-flex items-center justify-center gap-1 px-2.5 sm:px-3 rounded-md bg-light-primary-container text-light-on-primary-container border border-light-primary/30 hover:bg-light-primary-container/80 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change cursor-pointer shrink-0"
-                  >
-                    <span className="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">
-                      casino
-                    </span>
-                    <span className="font-label text-[12px] font-semibold leading-none whitespace-nowrap">
-                      랜덤 조건 뽑기
-                    </span>
-                  </button>
-                </div>
-
-                {isPromptModified && (
-                  <button
-                    type="button"
-                    onMouseDown={(e) => e.preventDefault()}
-                    onClick={handleResetPrompt}
-                    className="h-[34px] inline-flex items-center justify-center gap-1 px-2.5 sm:px-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change cursor-pointer shrink-0 ml-auto"
-                  >
-                    <span className="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">
-                      refresh
-                    </span>
-                    <span className="font-label text-[12px] font-semibold leading-none whitespace-nowrap">
-                      주제로 다시 생성
-                    </span>
-                  </button>
-                )}
+                <button
+                  type="button"
+                  disabled={!isPromptModified}
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={handleResetPrompt}
+                  className="h-[34px] inline-flex items-center justify-center gap-1 px-2.5 sm:px-3 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface active:scale-[0.98] disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:text-light-on-surface-variant disabled:active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change cursor-pointer shrink-0 ml-auto"
+                >
+                  <span className="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">
+                    refresh
+                  </span>
+                  <span className="font-label text-[12px] font-semibold leading-none whitespace-nowrap">
+                    주제로 다시 생성
+                  </span>
+                </button>
               </div>
 
               {isEditingPrompt ? (
@@ -638,19 +617,39 @@ export function HomeView({
                 </div>
               )}
 
-              <button
-                type="button"
-                onMouseDown={(e) => e.preventDefault()}
-                onClick={handleRecommendClick}
-                className="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition duration-state-change ease-state-change cursor-pointer"
-              >
-                <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
-                  auto_awesome
-                </span>
-                <span className="font-label text-label-lg whitespace-nowrap">
-                  이 프롬프트로 메뉴 추천받기
-                </span>
-              </button>
+              <div className="flex flex-col gap-gutter-sm">
+                <button
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={handleRecommendClick}
+                  className="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition duration-state-change ease-state-change cursor-pointer"
+                >
+                  <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
+                    auto_awesome
+                  </span>
+                  <span className="font-label text-label-lg whitespace-nowrap">
+                    이 프롬프트로 메뉴 추천받기
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => {
+                    setIsEditingPrompt(false);
+                    setDraftPrompt('');
+                    onRandomizeConditions();
+                  }}
+                  className="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container border border-light-primary/30 hover:bg-light-primary-container/80 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition duration-state-change ease-state-change cursor-pointer"
+                >
+                  <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
+                    casino
+                  </span>
+                  <span className="font-label text-label-lg whitespace-nowrap">
+                    랜덤 조건 뽑기
+                  </span>
+                </button>
+              </div>
             </div>
           </div>
         </section>
