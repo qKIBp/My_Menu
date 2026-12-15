@@ -2,6 +2,7 @@ import { ALL_TOPICS, DEFAULT_STATE, MEAL_TIMES, TOPIC_CATEGORIES } from '../data
 import type { AppState, MealTime } from '../types/menu';
 
 const STORAGE_KEY = 'mymenu_state';
+const SETTINGS_RESET_KEY = 'mymenu_settings_reset_v1';
 
 const LEGACY_TOPIC_MAP: Record<string, string> = {
   매운것: '매콤한 맛',
@@ -90,6 +91,11 @@ export function normalizePriceRange(
 
 export function loadAppState(): AppState {
   try {
+    const needsOneTimeSettingsReset = !localStorage.getItem(SETTINGS_RESET_KEY);
+    if (needsOneTimeSettingsReset) {
+      localStorage.setItem(SETTINGS_RESET_KEY, '1');
+    }
+
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return structuredClone(DEFAULT_STATE);
     const parsed = JSON.parse(raw) as Partial<AppState> & LegacyAppState;
@@ -109,15 +115,17 @@ export function loadAppState(): AppState {
       'min'
     );
 
-    const settingsPrices = normalizePriceRange(
-      typeof parsed.settingsMinPrice === 'string'
-        ? parsed.settingsMinPrice
-        : legacyMin ?? DEFAULT_STATE.settingsMinPrice,
-      typeof parsed.settingsMaxPrice === 'string'
-        ? parsed.settingsMaxPrice
-        : legacyMax ?? DEFAULT_STATE.settingsMaxPrice,
-      'min'
-    );
+    const settingsPrices = needsOneTimeSettingsReset
+      ? { minPrice: '', maxPrice: '' }
+      : normalizePriceRange(
+          typeof parsed.settingsMinPrice === 'string'
+            ? parsed.settingsMinPrice
+            : legacyMin ?? DEFAULT_STATE.settingsMinPrice,
+          typeof parsed.settingsMaxPrice === 'string'
+            ? parsed.settingsMaxPrice
+            : legacyMax ?? DEFAULT_STATE.settingsMaxPrice,
+          'min'
+        );
 
     return {
       homeMealTime: normalizeMealTime(parsed.homeMealTime, parsed.homeTopics ?? legacyTopics),
@@ -127,17 +135,27 @@ export function loadAppState(): AppState {
       homeCustomPrompt: typeof parsed.homeCustomPrompt === 'string'
         ? parsed.homeCustomPrompt
         : legacyPrompt ?? '',
-      settingsMealTime: normalizeMealTime(
-        parsed.settingsMealTime,
-        parsed.preferredTopics ?? legacyTopics
-      ),
-      preferredTopics: normalizeTopics(parsed.preferredTopics ?? legacyTopics, DEFAULT_STATE.preferredTopics),
+      settingsMealTime: needsOneTimeSettingsReset
+        ? ''
+        : normalizeMealTime(
+            parsed.settingsMealTime,
+            parsed.preferredTopics ?? legacyTopics
+          ),
+      preferredTopics: needsOneTimeSettingsReset
+        ? []
+        : normalizeTopics(parsed.preferredTopics ?? legacyTopics, DEFAULT_STATE.preferredTopics),
       settingsMinPrice: settingsPrices.minPrice,
       settingsMaxPrice: settingsPrices.maxPrice,
-      settingsCustomPrompt: typeof parsed.settingsCustomPrompt === 'string'
-        ? parsed.settingsCustomPrompt
-        : legacyPrompt ?? '',
-      likedMenus: Array.isArray(parsed.likedMenus) ? parsed.likedMenus : DEFAULT_STATE.likedMenus,
+      settingsCustomPrompt: needsOneTimeSettingsReset
+        ? ''
+        : typeof parsed.settingsCustomPrompt === 'string'
+          ? parsed.settingsCustomPrompt
+          : legacyPrompt ?? '',
+      likedMenus: needsOneTimeSettingsReset
+        ? []
+        : Array.isArray(parsed.likedMenus)
+          ? parsed.likedMenus
+          : DEFAULT_STATE.likedMenus,
     };
   } catch {
     return structuredClone(DEFAULT_STATE);

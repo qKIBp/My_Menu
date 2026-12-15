@@ -395,28 +395,11 @@ export const DEFAULT_STATE: AppState = {
   homeMaxPrice: '12000',
   homeCustomPrompt: '',
   settingsMealTime: '',
-  preferredTopics: ['한식', '매콤한 맛'],
-  settingsMinPrice: '5000',
-  settingsMaxPrice: '12000',
+  preferredTopics: [],
+  settingsMinPrice: '',
+  settingsMaxPrice: '',
   settingsCustomPrompt: '',
-  likedMenus: [
-    {
-      id: 'kimchi-stew',
-      name: '매콤한 김치찌개',
-      tags: ['한식', '매콤한 맛'],
-      status: 'in_progress',
-      note: '학교 앞 김치찌개집 가보기',
-      image: DISH_IMAGES.kimchiStew,
-    },
-    {
-      id: 'cheese-katsu',
-      name: '바삭한 치즈 돈카츠',
-      tags: ['일식', '담백한 맛'],
-      status: 'in_progress',
-      note: '점심 특선으로 추천받음',
-      image: DISH_IMAGES.cheeseKatsu,
-    },
-  ],
+  likedMenus: [],
 };
 
 export function resolveDishImage(name: string, id?: string, explicitImage?: string): string | undefined {
